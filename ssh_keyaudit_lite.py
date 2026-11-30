@@ -326,6 +326,7 @@ def main(argv: Optional[List[str]] = None) -> int:
                     "key type, bits and comment; flags DSA keys, weak RSA keys and keys without a comment. "
                     "Read-only.",
         epilog="Fleet scan, owner mapping, removal plan and JSON report: " + PRO_URL,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
     )
     parser.add_argument("file", nargs="?", default=None,
                         help="authorized_keys file to audit (default: ~/.ssh/authorized_keys; '-' reads stdin)")
